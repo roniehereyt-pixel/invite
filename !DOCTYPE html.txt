@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>💍 Ankit ❤️ Priya</h1>
+  <p>We are getting married</p>
+  <h2>25 December 2026</h2>
+  <button onclick="playMusic()">🎵 Play Music</button>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown">
+  <h2>Wedding Countdown</h2>
+  <div id="timer"></div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <h2>Our Memories</h2>
+  <img src="https://via.placeholder.com/200">
+  <img src="https://via.placeholder.com/200">
+  <img src="https://via.placeholder.com/200">
+</section>
+
+<!-- LOCATION -->
+<section class="location">
+  <h2>📍 Venue</h2>
+  <iframe 
+    src="https://maps.google.com/maps?q=prayagraj&t=&z=13&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+</section>
+
+<!-- MUSIC -->
+<audio id="bgMusic" src="music.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
